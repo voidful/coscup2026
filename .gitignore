@@ -1,0 +1,12 @@
+# 稽核產出的截圖
+shots/
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

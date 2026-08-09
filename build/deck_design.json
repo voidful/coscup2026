@@ -1,0 +1,118 @@
+{
+  "version": "1.1",
+  "paper_type": "architecture-heavy",
+  "deck_mood_family": "technical-minimal",
+  "supporting_moods": [],
+  "theme_preset": "monochrome-impeccable",
+  "semantic_palette": {
+    "accent": "#2563eb",
+    "accent_bg": "rgba(37,99,235,0.07)",
+    "positive": "#059669",
+    "positive_bg": "rgba(5,150,105,0.07)",
+    "negative": "#dc2626",
+    "negative_bg": "rgba(220,38,38,0.07)",
+    "neutral": "#6b7280"
+  },
+  "type_scale": {
+    "hero": "clamp(2.5rem, 4vw, 3.5rem)",
+    "title": "clamp(2rem, 3.5vw, 2.8rem)",
+    "subtitle": "1.35rem",
+    "body": "1.2rem",
+    "caption": "0.9rem",
+    "label": "0.85rem",
+    "equation": "1.6rem",
+    "metric_value": "2.8rem",
+    "hero_number": "4rem"
+  },
+  "spacing_scale": {
+    "slide_padding": "48px 56px",
+    "block_gap": "24px",
+    "section_gap": "40px",
+    "figure_margin": "16px",
+    "equation_padding": "24px 32px"
+  },
+  "style_balance": {
+    "clarity": "primary",
+    "simplicity": "high",
+    "fashion": "supporting",
+    "motion": "accent-only"
+  },
+  "motion_policy": {
+    "mode": "static-first",
+    "transition_ms": 320,
+    "max_transition_ms": 400,
+    "allowed_properties": [
+      "transform",
+      "opacity",
+      "background-color",
+      "color",
+      "box-shadow",
+      "border-color"
+    ],
+    "forbid": [
+      "transition: all",
+      "bounce",
+      "3d",
+      "parallax",
+      "fullscreen-only reflow"
+    ],
+    "respect_reduced_motion": true
+  },
+  "content_handling": {
+    "title_wrap": "balance",
+    "body_max_width": "56ch",
+    "requires_break_words": true,
+    "requires_min_width_zero": true,
+    "metric_labels_truncate": "only-if-still-obvious",
+    "tabular_numerals": true
+  },
+  "cohesion_rules": {
+    "max_supporting_moods": 2,
+    "max_background_treatments": 3,
+    "max_surface_styles": 2,
+    "forbid_forced_accent_rotation": true,
+    "forbid_responsive_stage_reflow": true
+  },
+  "page_role_families": {
+    "title": "hero",
+    "hook": "hero",
+    "takeaway": "distilled-close",
+    "closing": "distilled-close",
+    "problem": "editorial-two-zone",
+    "gap": "editorial-two-zone",
+    "limitation": "editorial-two-zone",
+    "contribution": "editorial-two-zone",
+    "method-overview": "figure-dominant",
+    "pipeline": "figure-dominant",
+    "architecture": "figure-dominant",
+    "objective": "equation-panel",
+    "theory": "equation-panel",
+    "algorithm": "equation-panel",
+    "main-result": "evidence-compare",
+    "ablation": "evidence-compare",
+    "analysis": "evidence-compare",
+    "qualitative": "gallery",
+    "future-work": "distilled-close"
+  },
+  "figure_treatment": "embed-primary",
+  "equation_treatment": "panel-centered",
+  "table_treatment": "highlight-best-row",
+  "fullscreen_contract": "stage-preserve",
+  "anti_patterns_enforced": [
+    "cards-on-cards",
+    "mood-roulette",
+    "app-shell",
+    "center-collapse",
+    "equation-wall",
+    "caption-as-body",
+    "over-accenting",
+    "responsive-slide-thinking"
+  ],
+  "comfort_targets": {
+    "hierarchy": 2,
+    "rhythm": 2,
+    "occupancy": 2,
+    "stability": 2,
+    "restraint": 2
+  }
+}
